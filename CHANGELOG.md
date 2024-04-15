@@ -3,3 +3,4 @@
 - 2024-04-11: refactor contract for gas efficiency
 - 2024-04-11: bump dependency versions
 - 2024-04-15: update contract compiler
+- 2024-04-15: add security notes
