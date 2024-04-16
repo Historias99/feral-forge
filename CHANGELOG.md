@@ -5,3 +5,4 @@
 - 2024-04-15: update contract compiler
 - 2024-04-15: add security notes
 - 2024-04-16: add initial project scaffold
+- 2024-04-16: optimize tokenURI loop
