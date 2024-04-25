@@ -7,3 +7,4 @@
 - 2024-04-16: add initial project scaffold
 - 2024-04-16: optimize tokenURI loop
 - 2024-04-16: add frontend skeleton
+- 2024-04-25: update license headers
