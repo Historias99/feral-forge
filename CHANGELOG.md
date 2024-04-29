@@ -11,3 +11,4 @@
 - 2024-04-25: add CI workflow
 - 2024-04-28: add .env.example
 - 2024-04-28: improve error handling in deploy script
+- 2024-04-29: add pinata upload helper
